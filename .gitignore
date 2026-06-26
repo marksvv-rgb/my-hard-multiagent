@@ -1,0 +1,11 @@
+.env
+data/topics.json
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.log
+.DS_Store
+Thumbs.db
